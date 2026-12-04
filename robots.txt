@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bojieli.github.io/ai-agent-book/sitemap.xml
+Sitemap: https://muyupeng615-arch.github.io/ai-agent-book/sitemap.xml
