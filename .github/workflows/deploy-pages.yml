@@ -80,8 +80,8 @@ jobs:
           path: site
 
   deploy:
-    # Publishing is owned by the canonical repository; forks still verify builds.
-    if: github.repository == 'bojieli/ai-agent-book' && github.event_name != 'pull_request'
+    # Publish the reading site from this fork.
+    if: github.repository == 'muyupeng615-arch/ai-agent-book' && github.event_name != 'pull_request'
     needs: build
     permissions:
       pages: write
